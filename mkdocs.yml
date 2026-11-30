@@ -166,8 +166,17 @@ nav:
       - 必修一:
         - U1 走近细胞:
           - U1-1 细胞是生命活动的基本单位: biology/senior/BX-1/U1-1.md
+        - U3 细胞的基本结构: biology/senior/BX-1/U3-1.md
+        - U4 细胞的物质输入和输出: biology/senior/BX-1/U4-1.md
+        - U5 细胞的能量供应和利用:
+          - 5.1 降低化学反应活化能的酶: biology/senior/BX-1/U5-1.md
+          - 5.2 细胞的能量“货币”ATP: biology/senior/BX-1/U5-2.md
+          - 5.3 细胞呼吸的原理和应用: biology/senior/BX-1/U5-3.md
+          - 5.4 光合作用与能量转化: biology/senior/BX-1/U5-4.md
         - U6 细胞的生命历程:
           - U6-1 细胞的增殖: biology/senior/BX-1/U6-1.md
+          - U6-2 细胞的分化、衰老和死亡: biology/senior/BX-1/U6-2.md
+        - 生物学基本知识: biology/senior/BX-1/basics.md
       - 必修二:
         - U1 遗传因子的发现:
           - U1-1 孟德尔的豌豆杂交实验（一）: biology/senior/BX-2/U1-1.md
