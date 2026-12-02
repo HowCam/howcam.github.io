@@ -73,21 +73,37 @@ nav:
         - 数列知识集锦: math/Sequence.md
       - 导数:
         - 导数知识集锦: math/Derivative.md
-  - 历史:
-    - 历史部分简介: history/history-intro.md
+  - 物理:
+    - 物理部分简介: physics/physics-intro.md
     - 初中部分:
-      - 九年级历史资料: history/grade-9.md
-      - 历史速查表格:
-        - 七年级: history/grade-7-form.md
-        - 八年级: history/grade-8-form.md
-        - 九年级: history/grade-9-form.md
+      - U1 机械运动: physics/junior/U1.md
+      - U2 声现象: physics/junior/U2.md
     - 高中部分:
-      - 中国古代政治制度: history/political-system-of-ancient-China.md
-  - 政治:
-    - 政治部分简介: politics/politics-intro.md
-    - 九年级政治资料: politics/grade-9.md
-    - 高中部分:
-      - 政治必修一: politics/BX-1.md
+      - 必修一:
+        - U1 运动的描述: physics/senior/BX-1/U1.md
+      - 必修三:
+        - U1 静电场:
+          - U1-1 电荷 电荷守恒定律: physics/senior/BX-3/U1-1.md
+      - 选择性必修二:
+        - U4 电磁震荡与电磁波:
+          - U4-1 电磁震荡: physics/senior/XB-2/U4-1.md
+          - U4-2 电磁波: physics/senior/XB-2/U4-2.md
+          - U4-3 电磁波谱: physics/senior/XB-2/U4-3.md
+          - U4-4 无线电波的发射、传播与接收: physics/senior/XB-2/U4-4.md
+          - U4-5 无线电波与移动互联网: physics/senior/XB-2/U4-5.md
+      - 选择性必修三:
+        - 第一章 分子动理论:
+          - U1-1 物体是由大量分子组成的: physics/senior/XB-3/U1-1.md
+          - U1-2 实验：用油膜法估测油酸分子的大小: physics/senior/XB-3/U1-2.md
+          - U1-3 分子的热运动: physics/senior/XB-3/U1-3.md
+          - U1-4 分子间的相互作用力: physics/senior/XB-3/U1-4.md
+          - U1-5 分子热运动的统计规律: physics/senior/XB-3/U1-5.md
+        - 第二章 固体、液体和气体:
+          - U2-1 固体和固体材料: physics/senior/XB-3/U2-1.md
+          - U2-2 液体: physics/senior/XB-3/U2-2.md
+          - U2-3 温度和温标: physics/senior/XB-3/U2-3.md
+          - U2-4 实验：探究气体等温变化的规律: physics/senior/XB-3/U2-4.md
+          - U2-5 气体的等容变化和等压变化: physics/senior/XB-3/U2-5.md
   - 化学:
     - 化学部分简介: chemistry/chemistry-intro.md
     - 初中部分:
@@ -126,14 +142,14 @@ nav:
           - 第二节 氮及其化合物: chemistry/senior/BX-2/C5/U5-2.md
           - 第三节 无机非金属材料: chemistry/senior/BX-2/C5/U5-3.md
           - 整理与提升: chemistry/senior/BX-2/C5/review.md
-        - 实验活动:
+        - 实验活动 4-5:
           - 实验活动 4 用化学沉淀法去除粗盐中的杂质离子: chemistry/senior/BX-2/exp4.md
           - 实验活动 5 不同价态含硫物质的转化: chemistry/senior/BX-2/exp5.md
         - 第六章 化学反应与能量:
           - 第一节 化学反应与能量变化: chemistry/senior/BX-2/C6/U6-1.md
           - 第二节 化学反应的速率与限度: chemistry/senior/BX-2/C6/U6-2.md
           - 整理与提升: chemistry/senior/BX-2/C6/review.md
-        - 实验活动:
+        - 实验活动 6-7:
           - 实验活动 6 化学能转化成电能: chemistry/senior/BX-2/exp6.md
           - 实验活动 7 化学反应速率的影响因素: chemistry/senior/BX-2/exp7.md
         - 第七章 有机化合物:
@@ -142,7 +158,7 @@ nav:
           - 第三节 乙醇与乙酸: chemistry/senior/BX-2/C7/U7-3.md
           - 第四节 基本营养物质: chemistry/senior/BX-2/C7/U7-4.md
           - 整理与提升: chemistry/senior/BX-2/C7/review.md
-        - 实验活动:
+        - 实验活动 8-9:
           - 实验活动 8 搭建球棍模型认识有机化合物分子结构的特点: chemistry/senior/BX-2/exp8.md
           - 实验活动 9 乙醇、乙酸的主要性质: chemistry/senior/BX-2/exp9.md
         - 第八章 化学与可持续发展:
@@ -228,38 +244,6 @@ nav:
           - 实验活动 1 乙酸乙酯的制备与性质: chemistry/senior/XB-3/exp1.md
           - 实验活动 2 有机化合物中常见官能团的检验: chemistry/senior/XB-3/exp2.md
           - 实验活动 3 糖类的性质: chemistry/senior/XB-3/exp3.md
-  - 物理:
-    - 物理部分简介: physics/physics-intro.md
-    - 分章节讲稿:
-      - 初中部分:
-        - U1 机械运动: physics/junior/U1.md
-        - U2 声现象: physics/junior/U2.md
-      - 高中部分:
-        - 必修一:
-          - U1 运动的描述: physics/senior/BX-1/U1.md
-        - 必修三:
-          - U1 静电场:
-            - U1-1 电荷 电荷守恒定律: physics/senior/BX-3/U1-1.md
-        - 选择性必修二:
-          - U4 电磁震荡与电磁波:
-            - U4-1 电磁震荡: physics/senior/XB-2/U4-1.md
-            - U4-2 电磁波: physics/senior/XB-2/U4-2.md
-            - U4-3 电磁波谱: physics/senior/XB-2/U4-3.md
-            - U4-4 无线电波的发射、传播与接收: physics/senior/XB-2/U4-4.md
-            - U4-5 无线电波与移动互联网: physics/senior/XB-2/U4-5.md
-        - 选择性必修三:
-          - 第一章 分子动理论:
-            - U1-1 物体是由大量分子组成的: physics/senior/XB-3/U1-1.md
-            - U1-2 实验：用油膜法估测油酸分子的大小: physics/senior/XB-3/U1-2.md
-            - U1-3 分子的热运动: physics/senior/XB-3/U1-3.md
-            - U1-4 分子间的相互作用力: physics/senior/XB-3/U1-4.md
-            - U1-5 分子热运动的统计规律: physics/senior/XB-3/U1-5.md
-          - 第二章 固体、液体和气体:
-            - U2-1 固体和固体材料: physics/senior/XB-3/U2-1.md
-            - U2-2 液体: physics/senior/XB-3/U2-2.md
-            - U2-3 温度和温标: physics/senior/XB-3/U2-3.md
-            - U2-4 实验：探究气体等温变化的规律: physics/senior/XB-3/U2-4.md
-            - U2-5 气体的等容变化和等压变化: physics/senior/XB-3/U2-5.md
   - 生物:
     - 生物部分简介: biology/biology-intro.md
     - 初中部分:
@@ -342,6 +326,22 @@ nav:
           - 3-2 蛋白质工程的原理和应用: biology/senior/XB-3/C3/U3-2.md
         - 第四章 生物技术的安全性与伦理问题:
           - 4-1 生物技术的安全性与伦理问题: biology/senior/XB-3/C4/U4-1.md
+  - 历史:
+    - 历史部分简介: history/history-intro.md
+    - 初中部分:
+      - 九年级历史资料: history/grade-9.md
+      - 历史速查表格:
+        - 七年级: history/grade-7-form.md
+        - 八年级: history/grade-8-form.md
+        - 九年级: history/grade-9-form.md
+    - 高中部分:
+      - 中国古代政治制度: history/political-system-of-ancient-China.md
+  - 政治:
+    - 政治部分简介: politics/politics-intro.md
+    - 初中部分:
+      - 九年级政治资料: politics/grade-9.md
+    - 高中部分:
+      - 政治必修一: politics/BX-1.md
 
 theme:
   name: material
