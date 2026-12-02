@@ -96,6 +96,108 @@ nav:
         - U0 绪言 化学使世界变得更加绚丽多彩: chemistry/junior/U0.md
         - U1 走进化学世界: chemistry/junior/U1.md
     - 高中部分:
+      - 必修第一册:
+        - 绪言: chemistry/senior/BX-1/intro.md
+        - 第一章 物质及其变化:
+          - 第一节 物质的分类及转化: chemistry/senior/BX-1/C1/U1-1.md
+          - 第二节 离子反应: chemistry/senior/BX-1/C1/U1-2.md
+          - 第三节 氧化还原反应: chemistry/senior/BX-1/C1/U1-3.md
+          - 整理与提升: chemistry/senior/BX-1/C1/review.md
+        - 第二章 海水中的重要元素——钠和氯:
+          - 第一节 钠及其化合物: chemistry/senior/BX-1/C2/U2-1.md
+          - 第二节 氯及其化合物: chemistry/senior/BX-1/C2/U2-2.md
+          - 第三节 物质的量: chemistry/senior/BX-1/C2/U2-3.md
+          - 整理与提升: chemistry/senior/BX-1/C2/review.md
+        - 实验活动 1 配制一定物质的量浓度的溶液: chemistry/senior/BX-1/exp1.md
+        - 第三章 铁 金属材料:
+          - 第一节 铁及其化合物: chemistry/senior/BX-1/C3/U3-1.md
+          - 第二节 金属材料: chemistry/senior/BX-1/C3/U3-2.md
+          - 整理与提升: chemistry/senior/BX-1/C3/review.md
+        - 实验活动 2 铁及其化合物的性质: chemistry/senior/BX-1/exp2.md
+        - 第四章 物质结构 元素周期律:
+          - 第一节 原子结构与元素周期表: chemistry/senior/BX-1/C4/U4-1.md
+          - 第二节 元素周期律: chemistry/senior/BX-1/C4/U4-2.md
+          - 第三节 化学键: chemistry/senior/BX-1/C4/U4-3.md
+          - 整理与提升: chemistry/senior/BX-1/C4/review.md
+        - 实验活动 3 同周期、同主族元素性质的递变: chemistry/senior/BX-1/exp3.md
+      - 必修第二册:
+        - 第五章 化工生产中的重要非金属元素:
+          - 第一节 硫及其化合物: chemistry/senior/BX-2/C5/U5-1.md
+          - 第二节 氮及其化合物: chemistry/senior/BX-2/C5/U5-2.md
+          - 第三节 无机非金属材料: chemistry/senior/BX-2/C5/U5-3.md
+          - 整理与提升: chemistry/senior/BX-2/C5/review.md
+        - 实验活动:
+          - 实验活动 4 用化学沉淀法去除粗盐中的杂质离子: chemistry/senior/BX-2/exp4.md
+          - 实验活动 5 不同价态含硫物质的转化: chemistry/senior/BX-2/exp5.md
+        - 第六章 化学反应与能量:
+          - 第一节 化学反应与能量变化: chemistry/senior/BX-2/C6/U6-1.md
+          - 第二节 化学反应的速率与限度: chemistry/senior/BX-2/C6/U6-2.md
+          - 整理与提升: chemistry/senior/BX-2/C6/review.md
+        - 实验活动:
+          - 实验活动 6 化学能转化成电能: chemistry/senior/BX-2/exp6.md
+          - 实验活动 7 化学反应速率的影响因素: chemistry/senior/BX-2/exp7.md
+        - 第七章 有机化合物:
+          - 第一节 认识有机化合物: chemistry/senior/BX-2/C7/U7-1.md
+          - 第二节 乙烯与有机高分子材料: chemistry/senior/BX-2/C7/U7-2.md
+          - 第三节 乙醇与乙酸: chemistry/senior/BX-2/C7/U7-3.md
+          - 第四节 基本营养物质: chemistry/senior/BX-2/C7/U7-4.md
+          - 整理与提升: chemistry/senior/BX-2/C7/review.md
+        - 实验活动:
+          - 实验活动 8 搭建球棍模型认识有机化合物分子结构的特点: chemistry/senior/BX-2/exp8.md
+          - 实验活动 9 乙醇、乙酸的主要性质: chemistry/senior/BX-2/exp9.md
+        - 第八章 化学与可持续发展:
+          - 第一节 自然资源的开发利用: chemistry/senior/BX-2/C8/U8-1.md
+          - 第二节 化学品的合理使用: chemistry/senior/BX-2/C8/U8-2.md
+          - 第三节 环境保护与绿色化学: chemistry/senior/BX-2/C8/U8-3.md
+          - 整理与提升: chemistry/senior/BX-2/C8/review.md
+      - 选择性必修一(化学反应原理):
+        - 引言: chemistry/senior/XB-1/intro.md
+        - 第一章 化学反应的热效应:
+          - 第一节 反应热: chemistry/senior/XB-1/C1/U1-1.md
+          - 第二节 反应热的计算: chemistry/senior/XB-1/C1/U1-2.md
+          - 整理与提升: chemistry/senior/XB-1/C1/review.md
+        - 第二章 化学反应速率与化学平衡:
+          - 第一节 化学反应速率: chemistry/senior/XB-1/C2/U2-1.md
+          - 第二节 化学平衡: chemistry/senior/XB-1/C2/U2-2.md
+          - 第三节 化学反应的方向: chemistry/senior/XB-1/C2/U2-3.md
+          - 第四节 化学反应的调控: chemistry/senior/XB-1/C2/U2-4.md
+          - 整理与提升: chemistry/senior/XB-1/C2/review.md
+        - 实验活动 1 探究影响化学平衡移动的因素: chemistry/senior/XB-1/exp1.md
+        - 第三章 水溶液中的离子反应与平衡:
+          - 第一节 电离平衡: chemistry/senior/XB-1/C3/U3-1.md
+          - 第二节 水的电离和溶液的 pH: chemistry/senior/XB-1/C3/U3-2.md
+          - 第三节 盐类的水解: chemistry/senior/XB-1/C3/U3-3.md
+          - 第四节 沉淀溶解平衡: chemistry/senior/XB-1/C3/U3-4.md
+          - 整理与提升: chemistry/senior/XB-1/C3/review.md
+        - 实验活动:
+          - 实验活动 2 强酸与强碱的中和滴定: chemistry/senior/XB-1/exp2.md
+          - 实验活动 3 盐类水解的应用: chemistry/senior/XB-1/exp3.md
+        - 第四章 化学反应与电能:
+          - 第一节 原电池: chemistry/senior/XB-1/C4/U4-1.md
+          - 第二节 电解池: chemistry/senior/XB-1/C4/U4-2.md
+          - 第三节 金属的腐蚀与防护: chemistry/senior/XB-1/C4/U4-3.md
+          - 整理与提升: chemistry/senior/XB-1/C4/review.md
+        - 实验活动:
+          - 实验活动 4 简单的电镀实验: chemistry/senior/XB-1/exp4.md
+          - 实验活动 5 制作简单的燃料电池: chemistry/senior/XB-1/exp5.md
+      - 选择性必修二(物质结构与性质):
+        - 引言: chemistry/senior/XB-2/intro.md
+        - 第一章 原子结构与性质:
+          - 第一节 原子结构: chemistry/senior/XB-2/C1/U1-1.md
+          - 第二节 原子结构与元素的性质: chemistry/senior/XB-2/C1/U1-2.md
+          - 整理与提升: chemistry/senior/XB-2/C1/review.md
+        - 第二章 分子结构与性质:
+          - 第一节 共价键: chemistry/senior/XB-2/C2/U2-1.md
+          - 第二节 分子的空间结构: chemistry/senior/XB-2/C2/U2-2.md
+          - 第三节 分子结构与物质的性质: chemistry/senior/XB-2/C2/U2-3.md
+          - 整理与提升: chemistry/senior/XB-2/C2/review.md
+        - 第三章 晶体结构与性质:
+          - 第一节 物质的聚集状态与晶体的常识: chemistry/senior/XB-2/C3/U3-1.md
+          - 第二节 分子晶体与共价晶体: chemistry/senior/XB-2/C3/U3-2.md
+          - 第三节 金属晶体与离子晶体: chemistry/senior/XB-2/C3/U3-3.md
+          - 第四节 配合物与超分子: chemistry/senior/XB-2/C3/U3-4.md
+          - 整理与提升: chemistry/senior/XB-2/C3/review.md
+        - 实验活动 简单配合物的形成: chemistry/senior/XB-2/exp1.md
       - 选择性必修三(有机):
         - 第一章 有机化合物的结构特点与研究方法:
           - 第一节 有机化合物的结构特点: chemistry/senior/XB-3/C1/U1-1.md
@@ -283,13 +385,13 @@ theme:
 
 plugins:
   - search
-  - git-committers:
-      repository: HowCam/howcam.github.io
-      branch: main
-  - git-revision-date-localized:
-      enable_creation_date: true
-      type: date
-      fallback_to_build_date: true
+  # - git-committers:
+  #     repository: HowCam/howcam.github.io
+  #     branch: main
+  # - git-revision-date-localized:
+  #     enable_creation_date: true
+  #     type: date
+  #     fallback_to_build_date: true
 
 markdown_extensions:
   - footnotes # 脚注
