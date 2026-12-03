@@ -4,3 +4,22 @@ body {
 :root {
     --md-text-font: "LXGW WenKai Screen";
  }
+
+.math-figure {
+    margin: 1.2rem auto;
+    text-align: center;
+}
+
+.math-figure svg {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    height: auto;
+}
+
+.math-figure figcaption {
+    margin-top: 0.45rem;
+    font-size: 0.85rem;
+    color: var(--md-default-fg-color--light);
+    text-align: center;
+}
