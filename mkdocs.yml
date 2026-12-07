@@ -353,6 +353,16 @@ nav:
       - 九年级政治资料: politics/grade-9.md
     - 高中部分:
       - 政治必修一: politics/BX-1.md
+  - 其它:
+    - 其它内容简介: other/other-intro.md
+    - 急救:
+      - 急救栏目简介: other/first-aid/index.md
+      - 紧急检查单: other/first-aid/emergency-checklist.md
+      - 红十字运动与救护概论: other/first-aid/red-cross-basics.md
+      - 心肺复苏与AED: other/first-aid/cpr-aed.md
+      - 创伤救护: other/first-aid/trauma.md
+      - 常见急症与意外伤害: other/first-aid/common-emergencies.md
+      - 实操考核要点速记: other/first-aid/practical.md
 
 theme:
   name: material
