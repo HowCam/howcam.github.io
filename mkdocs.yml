@@ -441,6 +441,7 @@ extra_javascript:
   - assets/katex-init.js
   - https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js
   - assets/mermaid-init.js
+  - assets/emergency-checklist.js
       
 extra_css:
   - https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css
