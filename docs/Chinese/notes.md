@@ -18,7 +18,7 @@
 
 ---
 
-&copy;Copyright HowCam 2021-2026
+&copy;Copyright HowCam 2021-2027
 
 ---
 
