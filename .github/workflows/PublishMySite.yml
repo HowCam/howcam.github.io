@@ -23,12 +23,15 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install mkdocs-material
-          pip install mkdocs-git-revision-date-localized-plugin
-          pip install mkdocs-git-committers-plugin-2
+          pip install -r requirements.txt
 
       - name: Build site
         run: mkdocs build
+
+      - name: Run search tests
+        run: |
+          python -m unittest discover -s tests -p "test_*.py"
+          node --test tests/search.test.js
 
       - name: Deploy to GitHub Pages
         env:

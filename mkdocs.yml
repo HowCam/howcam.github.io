@@ -404,6 +404,9 @@ theme:
         icon: material/toggle-switch
         name: 切换到日间模式
 
+hooks:
+  - hooks/search_index.py
+
 plugins:
   - search
   - git-committers:
